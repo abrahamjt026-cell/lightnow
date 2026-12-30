@@ -2480,7 +2480,7 @@
               <span id="eyebrow-text">Power is back · Ready to prioritize</span>
             </div>
             <h1 class="ln-title">
-              Light is back.
+              <span id="hero-headline">Light is back.</span>
               <em>Do the right job first.</em>
             </h1>
             <p class="ln-lead">
@@ -3093,6 +3093,7 @@
           hero.classList.add("hero-grid-light");
           sceneFrame.classList.remove("is-off");
           eyebrowText.textContent = "Power is back · Ready to prioritize";
+          byId("hero-headline").textContent = "Light is back.";
           ctaFlip.textContent = "Switch light off";
           navPill.classList.remove("is-off");
           navPill.setAttribute("aria-pressed", "true");
@@ -3112,6 +3113,7 @@
           hero.classList.add("hero-grid-dark");
           sceneFrame.classList.add("is-off");
           eyebrowText.textContent = "Outage mode · Unfinished jobs saved";
+          byId("hero-headline").textContent = "Light is gone.";
           ctaFlip.textContent = "Switch light on";
           navPill.classList.add("is-off");
           navPill.setAttribute("aria-pressed", "false");
