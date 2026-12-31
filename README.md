@@ -1,7 +1,11 @@
 # LightNow — Household Power Priority Planner
-[**Try LightNow live**](https://abrahamjt026-cell.github.io/lightnow/)
+[**Try LightNow live**](https://vercel-lightnow.vercel.app/)
 
-![LightNow](assets/hero-on.jpg)
+
+
+https://github.com/user-attachments/assets/985a5f93-0f4c-4042-81e4-b48e67d7c017
+
+
 **LightNow** helps households navigating unpredictable electricity decide **what to run first** when power returns — or pre-queue critical chores calmly during outages — using plain **English** or **Nigerian Pidgin**.
 
 Built as a self-contained static web app (`index.html` + local visual assets) with zero build steps or external backend dependencies.
